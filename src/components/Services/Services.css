@@ -1,0 +1,68 @@
+.oa-services {
+  background: var(--oa-bg-gray);
+}
+
+.oa-services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.oa-services__card {
+  background: #fff;
+  border-radius: var(--oa-radius-md);
+  padding: 34px 28px;
+  box-shadow: var(--oa-shadow-sm);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.oa-services__card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--oa-blue-500), var(--oa-gold-600));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.oa-services__card:hover {
+  box-shadow: var(--oa-shadow-lg);
+  transform: translateY(-6px);
+}
+
+.oa-services__card:hover::before {
+  transform: scaleX(1);
+}
+
+.oa-services__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--oa-blue-800);
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.oa-services__card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.oa-services__card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--oa-body);
+}
+
+@media (max-width: 860px) {
+  .oa-services__grid {
+    grid-template-columns: 1fr;
+  }
+}

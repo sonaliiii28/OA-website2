@@ -1,0 +1,48 @@
+.oa-who__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.oa-who__card {
+  background: var(--oa-bg-white);
+  border: 1px solid var(--oa-line);
+  border-radius: var(--oa-radius-md);
+  padding: 32px 28px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.oa-who__card:hover {
+  box-shadow: var(--oa-shadow-md);
+  transform: translateY(-4px);
+  border-color: var(--oa-blue-100);
+}
+
+.oa-who__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--oa-blue-50);
+  color: var(--oa-blue-600);
+  margin-bottom: 18px;
+}
+
+.oa-who__card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.oa-who__card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--oa-body);
+}
+
+@media (max-width: 860px) {
+  .oa-who__grid {
+    grid-template-columns: 1fr;
+  }
+}

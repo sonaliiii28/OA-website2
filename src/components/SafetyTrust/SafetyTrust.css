@@ -1,0 +1,73 @@
+.oa-safety {
+  position: relative;
+  background: linear-gradient(160deg, var(--oa-blue-900) 0%, var(--oa-blue-800) 60%, var(--oa-blue-700) 100%);
+  overflow: hidden;
+}
+
+.oa-safety__backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(93, 58, 155, 0.25), transparent 45%),
+    radial-gradient(circle at 5% 90%, rgba(104, 163, 222, 0.18), transparent 45%);
+  pointer-events: none;
+}
+
+.oa-safety__inner {
+  position: relative;
+}
+
+.oa-safety__title {
+  color: #fff;
+}
+
+.oa-safety__lede {
+  color: var(--oa-blue-tint-200);
+}
+
+.oa-safety__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+
+.oa-safety__card {
+  flex: 1 1 280px;
+  max-width: 340px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--oa-radius-md);
+  padding: 30px 26px;
+  backdrop-filter: blur(6px);
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.oa-safety__card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-4px);
+}
+
+.oa-safety__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(194, 136, 64, 0.18);
+  color: var(--oa-gold-300);
+  margin-bottom: 18px;
+}
+
+.oa-safety__card h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.oa-safety__card p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgba(219, 233, 247, 0.78);
+}

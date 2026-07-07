@@ -1,0 +1,24 @@
+.oa-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.oa-logo__word {
+  font-family: var(--oa-font-heading);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--oa-ink);
+  white-space: nowrap;
+}
+
+.oa-logo__word strong {
+  font-weight: 800;
+}
+
+.oa-logo__word--light {
+  color: #fff;
+}

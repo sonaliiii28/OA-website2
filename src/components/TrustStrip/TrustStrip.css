@@ -1,0 +1,35 @@
+.oa-trust {
+  background: #fff;
+  border-bottom: 1px solid var(--oa-line);
+}
+
+.oa-trust__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  padding-block: 26px;
+}
+
+.oa-trust__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--oa-ink-soft);
+  white-space: nowrap;
+}
+
+.oa-trust__item svg {
+  color: var(--oa-blue-500);
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .oa-trust__inner {
+    justify-content: center;
+    text-align: center;
+  }
+}

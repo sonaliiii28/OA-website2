@@ -1,0 +1,329 @@
+.oa-hero {
+  position: relative;
+  background: linear-gradient(150deg, var(--oa-blue-900) 0%, var(--oa-blue-800) 48%, var(--oa-blue-700) 100%);
+  overflow: hidden;
+  padding-block: 76px 88px;
+}
+
+.oa-hero__backdrop {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(104, 163, 222, 0.16), transparent 55%),
+    radial-gradient(circle at 85% 0%, rgba(93, 58, 155, 0.22), transparent 45%),
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: auto, auto, 26px 26px;
+  background-position: 0 0, 0 0, 0 0;
+  opacity: 1;
+  pointer-events: none;
+}
+
+.oa-hero__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.oa-hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.oa-hero__title {
+  font-size: clamp(32px, 4.2vw, 48px);
+  color: #fff;
+  line-height: 1.14;
+}
+
+.oa-hero__break {
+  display: none;
+}
+
+.oa-hero__subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--oa-blue-tint-200);
+  max-width: 540px;
+}
+
+.oa-hero__micro {
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(219, 233, 247, 0.72);
+  max-width: 520px;
+}
+
+.oa-hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+/* ---------- Visual composition ---------- */
+
+.oa-hero__visual {
+  position: relative;
+  min-height: 460px;
+}
+
+.oa-hero__glow {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, rgba(104, 163, 222, 0.35), transparent 70%);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.oa-hero__card {
+  position: relative;
+  background: #fff;
+  border-radius: var(--oa-radius-md);
+  box-shadow: var(--oa-shadow-lg);
+}
+
+.oa-hero__card--dashboard {
+  padding: 22px 22px 18px;
+  width: min(420px, 100%);
+  margin-left: auto;
+}
+
+.oa-hero__card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--oa-line);
+  color: var(--oa-blue-600);
+}
+
+.oa-hero__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--oa-font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--oa-ink);
+}
+
+.oa-hero__live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1c9a5b;
+  box-shadow: 0 0 0 0 rgba(28, 154, 91, 0.6);
+  animation: oa-pulse 2s infinite;
+}
+
+@keyframes oa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(28, 154, 91, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(28, 154, 91, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(28, 154, 91, 0);
+  }
+}
+
+.oa-hero__rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.oa-hero__rows li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.oa-hero__row-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--oa-ink-soft);
+  font-weight: 500;
+}
+
+.oa-hero__row-label svg {
+  color: var(--oa-blue-500);
+  flex-shrink: 0;
+}
+
+.oa-hero__badge {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--oa-radius-pill);
+}
+
+.oa-hero__badge--confirmed {
+  background: #e3f5ec;
+  color: #1c6b4a;
+}
+.oa-hero__badge--enroute {
+  background: var(--oa-blue-50);
+  color: var(--oa-blue-600);
+}
+.oa-hero__badge--scheduled {
+  background: var(--oa-bg-gray);
+  color: var(--oa-muted);
+}
+
+.oa-hero__card-foot {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--oa-line);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--oa-gold-600);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.oa-hero__card--phone {
+  position: absolute;
+  left: -6px;
+  bottom: -34px;
+  width: 190px;
+  padding: 18px 16px 20px;
+  border: 1px solid var(--oa-line);
+}
+
+.oa-hero__phone-notch {
+  width: 46px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--oa-gray-200);
+  margin: 0 auto 14px;
+}
+
+.oa-hero__phone-eyebrow {
+  font-family: var(--oa-font-heading);
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--oa-ink);
+  margin-bottom: 8px;
+}
+
+.oa-hero__phone-loc,
+.oa-hero__phone-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--oa-body);
+  margin-bottom: 6px;
+}
+
+.oa-hero__phone-loc svg,
+.oa-hero__phone-time svg {
+  color: var(--oa-blue-500);
+  flex-shrink: 0;
+}
+
+.oa-hero__phone-btn {
+  width: 100%;
+  margin-top: 10px;
+  background: var(--oa-blue-500);
+  color: #fff;
+  border: none;
+  border-radius: var(--oa-radius-pill);
+  padding: 9px;
+  font-family: var(--oa-font-heading);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: default;
+}
+
+.oa-hero__chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #fff;
+  color: var(--oa-ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: var(--oa-radius-pill);
+  box-shadow: var(--oa-shadow-md);
+}
+
+.oa-hero__chip svg {
+  color: var(--oa-gold-600);
+}
+
+.oa-hero__chip--top {
+  top: 4%;
+  right: 4%;
+}
+
+.oa-hero__chip--bottom {
+  bottom: 6%;
+  right: 14%;
+}
+
+@media (max-width: 1080px) {
+  .oa-hero__inner {
+    grid-template-columns: 1fr;
+  }
+  .oa-hero__copy {
+    align-items: center;
+    text-align: center;
+  }
+  .oa-hero__subtitle,
+  .oa-hero__micro {
+    max-width: 640px;
+  }
+  .oa-hero__ctas {
+    justify-content: center;
+  }
+  .oa-hero__visual {
+    max-width: 480px;
+    margin-inline: auto;
+  }
+  .oa-hero__card--dashboard {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .oa-hero {
+    padding-block: 56px 96px;
+  }
+  .oa-hero__visual {
+    min-height: 400px;
+  }
+  .oa-hero__chip--top {
+    top: -2%;
+    right: 0;
+  }
+  .oa-hero__chip--bottom {
+    bottom: 2%;
+    right: 2%;
+  }
+  .oa-hero__card--phone {
+    left: 0;
+    bottom: -46px;
+    width: 168px;
+  }
+}
